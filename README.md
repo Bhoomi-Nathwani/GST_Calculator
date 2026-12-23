@@ -27,7 +27,7 @@ A modern and responsive GST Calculator built using HTML, CSS and JavaScript.
 4. The calculator will open in Google Chrome.
 
 ## Developer
-Abhik Muliya
+Bhoomi Nathwani
 
 ## License
 MIT License
